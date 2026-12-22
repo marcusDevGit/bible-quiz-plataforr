@@ -1,0 +1,18 @@
+{
+  "original_questions": 50,
+  "additional_questions": 53,
+  "total_questions": 103,
+  "categories": 17,
+  "all_questions_have_four_options_A_to_D": true,
+  "exactly_one_correct_answer_per_question": true,
+  "unique_question_ids": true,
+  "unique_category_ids": true,
+  "categories_cover_all_questions": true,
+  "duplicate_option_text_questions": [],
+  "difficulty_distribution_additional": {
+    "EASY": 20,
+    "MEDIUM": 28,
+    "HARD": 5
+  },
+  "validation": "PASS"
+}

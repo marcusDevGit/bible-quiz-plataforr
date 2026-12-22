@@ -23,7 +23,7 @@ export const alternativeSchema = z.object({
 export const questionSchema = z.object({
   title: z.string().min(5, "A pergunta deve ter pelo menos 5 caracteres"),
   difficulty: z.enum(["EASY", "MEDIUM", "HARD"], {
-    errorMap: () => ({ message: "Dificuldade inválida" }),
+    error: "Dificuldade inválida",
   }),
   categoryId: z.string().uuid("Categoria inválida"),
   reference: z.string().min(3, "A referência bíblica é obrigatória"),

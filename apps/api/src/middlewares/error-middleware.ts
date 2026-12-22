@@ -33,8 +33,8 @@ function sendErrorResponse(
   statusCode: number,
   message: string,
   requestId?: string,
-) {
-  return res.status(statusCode).json({
+): void {
+  res.status(statusCode).json({
     status: "error",
     message,
     ...(requestId ? { requestId } : {}),
@@ -49,22 +49,24 @@ export function errorMiddleware(
   req: Request,
   res: Response,
   _next: NextFunction,
-) {
+): void {
   const requestId = req.requestId;
 
   if (error instanceof ZodError) {
-    return res.status(400).json({
+    res.status(400).json({
       status: "validation_error",
       ...(requestId ? { requestId } : {}),
-      errors: error.errors.map((err) => ({
+      errors: error.issues.map((err) => ({
         field: err.path.join("."),
         message: err.message,
       })),
     });
+    return;
   }
 
   if (error instanceof AppError) {
-    return sendErrorResponse(res, error.statusCode, error.message, requestId);
+    sendErrorResponse(res, error.statusCode, error.message, requestId);
+    return;
   }
 
   const bodyError =
@@ -75,21 +77,23 @@ export function errorMiddleware(
     bodyError?.type === "entity.parse.failed" ||
     (error instanceof SyntaxError && "body" in error)
   ) {
-    return sendErrorResponse(
+    sendErrorResponse(
       res,
       400,
       "Corpo da requisição JSON inválido",
       requestId,
     );
+    return;
   }
 
   if (bodyError?.type === "entity.too.large" || bodyError?.status === 413) {
-    return sendErrorResponse(
+    sendErrorResponse(
       res,
       413,
       "Tamanho da requisição excede o limite permitido",
       requestId,
     );
+    return;
   }
 
   if (error instanceof Prisma.PrismaClientKnownRequestError) {
@@ -101,7 +105,8 @@ export function errorMiddleware(
         method: req.method,
         path: req.originalUrl || req.url,
       });
-      return sendErrorResponse(res, mapped.statusCode, mapped.message, requestId);
+      sendErrorResponse(res, mapped.statusCode, mapped.message, requestId);
+      return;
     }
   }
 
@@ -113,5 +118,5 @@ export function errorMiddleware(
     error,
   });
 
-  return sendErrorResponse(res, 500, "Internal Server Error", requestId);
+  sendErrorResponse(res, 500, "Internal Server Error", requestId);
 }

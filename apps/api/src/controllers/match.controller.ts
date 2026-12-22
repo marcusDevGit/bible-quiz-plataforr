@@ -11,8 +11,7 @@ const streakService = new StreakService();
 const submitMatchSchema = z.object({
   score: z
     .number({
-      required_error: "Pontuação inválida",
-      invalid_type_error: "Pontuação inválida",
+      error: "Pontuação inválida",
     })
     .min(0, "Pontuação inválida"),
   answers: z
@@ -26,24 +25,26 @@ const submitMatchSchema = z.object({
 });
 
 export class MatchController {
-  async submitMatch(req: Request, res: Response) {
+  async submitMatch(req: Request, res: Response): Promise<void> {
     try {
       const userId = (req as AuthenticatedRequest).userId;
 
       if (!userId) {
-        return res.status(401).json({ message: "Usuário não autenticado" });
+        res.status(401).json({ message: "Usuário não autenticado" });
+        return;
       }
 
-      const parsed = submitMatchSchema.safeParse(req.body);
+      const parsed = submitMatchSchema.safeParse(req.body ?? {});
       if (!parsed.success) {
         const firstIssue = parsed.error.issues[0];
-        return res.status(400).json({
+        res.status(400).json({
           message: firstIssue?.message || "Dados da partida inválidos",
           errors: parsed.error.issues.map((err) => ({
             field: err.path.join("."),
             message: err.message,
           })),
         });
+        return;
       }
 
       const { score: rawScore, answers } = parsed.data;
@@ -148,7 +149,7 @@ export class MatchController {
 
         return { match, userRanking, streakResult };
       });
-      return res.status(201).json({
+      res.status(201).json({
         message: "Resultado registrado com sucesso!",
         xpGained,
         totalPoints: result.userRanking.points,
@@ -157,7 +158,7 @@ export class MatchController {
       });
     } catch (error: any) {
       console.error("Erro ao registrar partida:", error);
-      return res
+      res
         .status(500)
         .json({ message: "Erro interno ao registrar partida" });
     }

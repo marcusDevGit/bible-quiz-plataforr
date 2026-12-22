@@ -1,9 +1,11 @@
 import { afterEach, describe, it, mock } from "node:test";
 import assert from "node:assert/strict";
 import { EventEmitter } from "node:events";
+import type { AddressInfo } from "node:net";
 import { Prisma } from "@prisma/client";
 import { ZodError, z } from "zod";
 import type { NextFunction, Request, Response } from "express";
+import { app } from "../app";
 import { logger } from "../observability/logger";
 import {
   requestContextMiddleware,
@@ -186,7 +188,13 @@ describe("Observability — Logger, Request Context, Health Check & Global Error
     const zodMock = createMockResponse();
     errorMiddleware(schemaResult.error as ZodError, baseReq, zodMock.res, noopNext);
     assert.equal(zodMock.getStatus(), 400);
-    assert.equal((zodMock.getBody() as { status: string }).status, "validation_error");
+    const zodBody = zodMock.getBody() as {
+      status: string;
+      errors: Array<{ field: string; message: string }>;
+    };
+    assert.equal(zodBody.status, "validation_error");
+    assert.equal(zodBody.errors[0]?.field, "name");
+    assert.ok(zodBody.errors[0]?.message.length > 0);
 
     // 2) AppError
     const appMock = createMockResponse();
@@ -229,6 +237,48 @@ describe("Observability — Logger, Request Context, Health Check & Global Error
       message: "Internal Server Error",
       requestId: "req-err-1",
     });
+  });
+
+  it("Express 5 deve montar rotas, tratar erros nativamente e aceitar POST sem body sem TypeError", async () => {
+    mock.method(console, "log", () => {});
+
+    const server = await new Promise<ReturnType<typeof app.listen>>((resolve) => {
+      const s = app.listen(0, "127.0.0.1", () => resolve(s));
+    });
+
+    try {
+      const { port } = server.address() as AddressInfo;
+      const baseUrl = `http://127.0.0.1:${port}`;
+
+      const rootRes = await fetch(`${baseUrl}/`);
+      assert.equal(rootRes.status, 200);
+      assert.deepEqual(await rootRes.json(), {
+        message: "Bible Quiz API is running",
+      });
+
+      const notFoundRes = await fetch(`${baseUrl}/rota-inexistente-express5`);
+      assert.equal(notFoundRes.status, 404);
+      const notFoundBody = (await notFoundRes.json()) as { status: string };
+      assert.equal(notFoundBody.status, "error");
+
+      const forgotRes = await fetch(`${baseUrl}/auth/forgot-password`, {
+        method: "POST",
+      });
+      assert.equal(forgotRes.status, 200);
+
+      const unauthRes = await fetch(`${baseUrl}/users/me`);
+      assert.equal(unauthRes.status, 401);
+      const unauthBody = (await unauthRes.json()) as {
+        status: string;
+        message: string;
+      };
+      assert.equal(unauthBody.status, "error");
+      assert.equal(unauthBody.message, "Token de autenticação não encontrado");
+    } finally {
+      await new Promise<void>((resolve, reject) => {
+        server.close((err) => (err ? reject(err) : resolve()));
+      });
+    }
   });
 });
 

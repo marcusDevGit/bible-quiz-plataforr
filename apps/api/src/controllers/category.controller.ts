@@ -5,20 +5,20 @@ import { categorySchema } from "@bible-quiz/shared-validation";
 const categoryService = new CategoryService();
 
 export class CategoryController {
-  list = async (req: Request, res: Response, next: NextFunction) => {
+  list = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const categories = await categoryService.list();
-      return res.status(200).json(categories);
+      res.status(200).json(categories);
     } catch (error) {
       next(error);
     }
   };
 
-  create = async (req: Request, res: Response, next: NextFunction) => {
+  create = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const validatedData = categorySchema.parse(req.body);
       const category = await categoryService.create(validatedData);
-      return res.status(201).json({
+      res.status(201).json({
         message: "Categoria criada com sucesso.",
         category,
       });
@@ -26,12 +26,16 @@ export class CategoryController {
       next(error);
     }
   };
-  update = async (req: Request, res: Response, next: NextFunction) => {
+  update = async (
+    req: Request<{ id: string }>,
+    res: Response,
+    next: NextFunction,
+  ): Promise<void> => {
     try {
       const { id } = req.params;
       const validatedData = categorySchema.parse(req.body);
       const category = await categoryService.update(id, validatedData);
-      return res.status(200).json({
+      res.status(200).json({
         message: "Categoria atualizada com sucesso.",
         category,
       });
@@ -40,11 +44,15 @@ export class CategoryController {
     }
   };
 
-  delete = async (req: Request, res: Response, next: NextFunction) => {
+  delete = async (
+    req: Request<{ id: string }>,
+    res: Response,
+    next: NextFunction,
+  ): Promise<void> => {
     try {
       const { id } = req.params;
       await categoryService.delete(id);
-      return res.status(200).json({
+      res.status(200).json({
         message: "Categoria deletada com sucesso.",
       });
     } catch (error) {

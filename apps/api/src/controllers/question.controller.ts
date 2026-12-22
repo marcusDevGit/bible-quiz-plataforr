@@ -10,7 +10,7 @@ const checkAnswerSchema = z.object({
 });
 
 export class QuestionController {
-  list = async (req: Request, res: Response, next: NextFunction) => {
+  list = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const { categoryId, difficulty, search, page, limit } = req.query;
       const filters = {
@@ -23,38 +23,46 @@ export class QuestionController {
 
       const isAdmin = req.user?.role === "ADMIN";
       const result = await questionService.list(filters, isAdmin);
-      return res.status(200).json(result);
+      res.status(200).json(result);
     } catch (error) {
       next(error);
     }
   };
-  getById = async (req: Request, res: Response, next: NextFunction) => {
+  getById = async (
+    req: Request<{ id: string }>,
+    res: Response,
+    next: NextFunction,
+  ): Promise<void> => {
     try {
       const { id } = req.params;
       const isAdmin = req.user?.role === "ADMIN";
       const question = await questionService.getById(id, isAdmin);
-      return res.status(200).json(question);
+      res.status(200).json(question);
     } catch (error) {
       next(error);
     }
   };
 
-  checkAnswer = async (req: Request, res: Response, next: NextFunction) => {
+  checkAnswer = async (
+    req: Request<{ id: string }>,
+    res: Response,
+    next: NextFunction,
+  ): Promise<void> => {
     try {
       const { id } = req.params;
       const { alternativeId } = checkAnswerSchema.parse(req.body ?? {});
       const result = await questionService.checkAnswer(id, alternativeId);
-      return res.status(200).json(result);
+      res.status(200).json(result);
     } catch (error) {
       next(error);
     }
   };
 
-  create = async (req: Request, res: Response, next: NextFunction) => {
+  create = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const validatedData = questionSchema.parse(req.body);
       const question = await questionService.create(validatedData);
-      return res.status(201).json({
+      res.status(201).json({
         message: "Pergunta criada com sucesso",
         question,
       });
@@ -62,12 +70,16 @@ export class QuestionController {
       next(error);
     }
   };
-  update = async (req: Request, res: Response, next: NextFunction) => {
+  update = async (
+    req: Request<{ id: string }>,
+    res: Response,
+    next: NextFunction,
+  ): Promise<void> => {
     try {
       const { id } = req.params;
       const validatedData = questionSchema.parse(req.body);
       const question = await questionService.update(id, validatedData);
-      return res.status(200).json({
+      res.status(200).json({
         message: "Pergunta atualizada com sucesso.",
         question,
       });
@@ -75,11 +87,15 @@ export class QuestionController {
       next(error);
     }
   };
-  delete = async (req: Request, res: Response, next: NextFunction) => {
+  delete = async (
+    req: Request<{ id: string }>,
+    res: Response,
+    next: NextFunction,
+  ): Promise<void> => {
     try {
       const { id } = req.params;
       await questionService.delete(id);
-      return res.status(200).json({
+      res.status(200).json({
         message: "Pergunta excluída com sucesso.",
       });
     } catch (error) {
