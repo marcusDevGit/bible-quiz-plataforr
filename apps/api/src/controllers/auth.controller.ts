@@ -20,12 +20,12 @@ const updateProfileSchema = z.object({
 });
 
 export class AuthController {
-  register = async (req: Request, res: Response, next: NextFunction) => {
+  register = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const validatedData = registerSchema.parse(req.body);
       const user = await authService.register(validatedData);
 
-      return res.status(201).json({
+      res.status(201).json({
         message: "Usuário cadastrado com sucesso",
         user,
       });
@@ -34,22 +34,22 @@ export class AuthController {
     }
   };
 
-  login = async (req: Request, res: Response, next: NextFunction) => {
+  login = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const validatedData = loginSchema.parse(req.body);
       const result = await authService.login(validatedData);
 
-      return res.status(200).json(result);
+      res.status(200).json(result);
     } catch (error) {
       next(error);
     }
   };
 
-  me = async (req: Request, res: Response, next: NextFunction) => {
+  me = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const userId = (req as AuthenticatedRequest).userId;
       const user = await authService.getProfile(userId);
-      return res.status(200).json({
+      res.status(200).json({
         user,
         recentMatches: user.recentMatches,
         stats: user.stats,
@@ -59,17 +59,17 @@ export class AuthController {
     }
   };
 
-  updateProfile = async (req: Request, res: Response, next: NextFunction) => {
+  updateProfile = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const userId = (req as AuthenticatedRequest).userId;
-      const validatedData = updateProfileSchema.parse(req.body);
+      const validatedData = updateProfileSchema.parse(req.body ?? {});
       const user = await authService.updateProfile(userId, {
         name: validatedData.name,
         password: validatedData.password,
         avatar:
           validatedData.avatar === "" ? null : validatedData.avatar,
       });
-      return res.status(200).json({
+      res.status(200).json({
         message: "Perfil atualizado com sucesso",
         user,
       });
@@ -78,19 +78,19 @@ export class AuthController {
     }
   };
 
-  getAdminStats = async (req: Request, res: Response, next: NextFunction) => {
+  getAdminStats = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const stats = await authService.getAdminStats();
-      return res.status(200).json(stats);
+      res.status(200).json(stats);
     } catch (error) {
       next(error);
     }
   };
 
-  listUsers = async (req: Request, res: Response, next: NextFunction) => {
+  listUsers = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
     try {
       const users = await authService.listUsers();
-      return res.status(200).json({ users });
+      res.status(200).json({ users });
     } catch (error) {
       next(error);
     }

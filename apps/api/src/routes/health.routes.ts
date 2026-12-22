@@ -19,14 +19,14 @@ async function defaultDatabaseHealthCheck(): Promise<{ latencyMs: number }> {
 export function createHealthHandler(
   checkDatabase: DatabaseHealthChecker = defaultDatabaseHealthCheck,
 ) {
-  return async function healthCheck(req: Request, res: Response) {
+  return async function healthCheck(req: Request, res: Response): Promise<void> {
     const timestamp = new Date().toISOString();
     const uptimeSeconds = Math.floor(process.uptime());
     const environment = process.env.NODE_ENV || "development";
 
     try {
       const { latencyMs } = await checkDatabase();
-      return res.status(200).json({
+      res.status(200).json({
         status: "ok",
         timestamp,
         uptimeSeconds,
@@ -42,7 +42,7 @@ export function createHealthHandler(
         reason: error instanceof Error ? error.message : "Database check failed",
       });
 
-      return res.status(503).json({
+      res.status(503).json({
         status: "degraded",
         timestamp,
         uptimeSeconds,

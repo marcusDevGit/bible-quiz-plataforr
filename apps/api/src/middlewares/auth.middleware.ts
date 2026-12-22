@@ -77,24 +77,26 @@ export function createRequireAdmin(
     req: Request,
     res: Response,
     next: NextFunction,
-  ) {
+  ): Promise<void> {
     const userId = req.user?.id || (req as AuthenticatedRequest).userId;
 
     if (!userId) {
-      return res.status(401).json({
+      res.status(401).json({
         status: "error",
         message: "Usuário não autenticado",
       });
+      return;
     }
 
     try {
       const user = await findUserRole(userId);
 
       if (!user || user.role !== "ADMIN") {
-        return res.status(403).json({
+        res.status(403).json({
           status: "error",
           message: "Acesso negado: permissão de administrador necessária",
         });
+        return;
       }
 
       req.user = {
@@ -102,9 +104,9 @@ export function createRequireAdmin(
         role: user.role,
       };
 
-      return next();
+      next();
     } catch (error) {
-      return next(error);
+      next(error);
     }
   };
 }

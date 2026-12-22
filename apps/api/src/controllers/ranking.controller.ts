@@ -87,7 +87,7 @@ async function getRankingByPeriod(days: number) {
 }
 
 export class RankingController {
-  async getGlobalRanking(req: Request, res: Response) {
+  async getGlobalRanking(req: Request, res: Response): Promise<void> {
     try {
       const topRankings = await prisma.ranking.findMany({
         take: 50,
@@ -111,32 +111,32 @@ export class RankingController {
         avatar: rank.user.avatar,
         points: rank.points,
       }));
-      return res.json({ ranking: formatterdRanking });
+      res.json({ ranking: formatterdRanking });
     } catch (error) {
       console.log(error);
-      return res.status(500).json({ message: "Erro ao buscar ranking" });
+      res.status(500).json({ message: "Erro ao buscar ranking" });
     }
   }
 
-  async getWeeklyRanking(req: Request, res: Response) {
+  async getWeeklyRanking(req: Request, res: Response): Promise<void> {
     try {
       const formattedRanking = await getRankingByPeriod(7);
-      return res.json({ ranking: formattedRanking });
+      res.json({ ranking: formattedRanking });
     } catch (error) {
       console.error("Erro ao obter ranking semanal:", error);
-      return res
+      res
         .status(500)
         .json({ message: "Erro ao buscar ranking semanal" });
     }
   }
 
-  async getMonthlyRanking(req: Request, res: Response) {
+  async getMonthlyRanking(req: Request, res: Response): Promise<void> {
     try {
       const formattedRanking = await getRankingByPeriod(30);
-      return res.json({ ranking: formattedRanking });
+      res.json({ ranking: formattedRanking });
     } catch (error) {
       console.error("Erro ao obter ranking mensal:", error);
-      return res.status(500).json({ message: "Erro ao buscar ranking mensal" });
+      res.status(500).json({ message: "Erro ao buscar ranking mensal" });
     }
   }
 }

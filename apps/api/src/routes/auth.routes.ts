@@ -10,10 +10,10 @@ authRouter.post("/auth/login", authController.login);
 authRouter.put("/users/profile", authMiddleware, authController.updateProfile);
 
 authRouter.post("/auth/forgot-password", async (req, res) => {
-  const { email } = req.body;
+  const { email } = req.body ?? {};
   console.log(`📩 [Recuperação de Senha] Solicitada para: ${email}`);
   
-  return res.status(200).json({
+  res.status(200).json({
     message: "Se o e-mail estiver cadastrado, as instruções foram enviadas.",
   });
 });
