@@ -1,0 +1,89 @@
+{
+  "categories": [
+    {
+      "id": "evangelhos",
+      "name": "Evangelhos",
+      "description": "Perguntas relacionadas aos Evangelhos."
+    },
+    {
+      "id": "antigo-testamento",
+      "name": "Antigo Testamento",
+      "description": "Perguntas relacionadas ao Antigo Testamento."
+    },
+    {
+      "id": "novo-testamento",
+      "name": "Novo Testamento",
+      "description": "Perguntas relacionadas ao Novo Testamento."
+    },
+    {
+      "id": "profetas",
+      "name": "Profetas",
+      "description": "Perguntas sobre os profetas bíblicos."
+    },
+    {
+      "id": "apostolos",
+      "name": "Apóstolos",
+      "description": "Perguntas sobre os apóstolos."
+    },
+    {
+      "id": "milagres",
+      "name": "Milagres",
+      "description": "Perguntas sobre milagres bíblicos."
+    },
+    {
+      "id": "personagens",
+      "name": "Personagens Bíblicos",
+      "description": "Perguntas sobre personagens bíblicos."
+    },
+    {
+      "id": "apocalipse",
+      "name": "Apocalipse",
+      "description": "Perguntas sobre o livro do Apocalipse."
+    },
+    {
+      "id": "atos-dos-apostolos",
+      "name": "Atos dos Apóstolos",
+      "description": "Perguntas sobre a igreja primitiva conforme o livro de Atos."
+    },
+    {
+      "id": "cartas-paulinas",
+      "name": "Cartas Paulinas",
+      "description": "Perguntas sobre as cartas atribuídas a Paulo."
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "description": "Perguntas sobre o livro de Daniel e seus acontecimentos."
+    },
+    {
+      "id": "discipulos",
+      "name": "Discípulos",
+      "description": "Perguntas sobre os discípulos de Jesus."
+    },
+    {
+      "id": "juizes",
+      "name": "Juízes",
+      "description": "Perguntas sobre os juízes de Israel."
+    },
+    {
+      "id": "parabolas",
+      "name": "Parábolas",
+      "description": "Perguntas sobre as parábolas ensinadas por Jesus."
+    },
+    {
+      "id": "patriarcas",
+      "name": "Patriarcas",
+      "description": "Perguntas sobre os patriarcas e suas famílias."
+    },
+    {
+      "id": "pentateuco",
+      "name": "Pentateuco",
+      "description": "Perguntas sobre Gênesis, Êxodo, Levítico, Números e Deuteronômio."
+    },
+    {
+      "id": "reis",
+      "name": "Reis",
+      "description": "Perguntas sobre os reis e os acontecimentos dos reinos de Israel e Judá."
+    }
+  ]
+}
