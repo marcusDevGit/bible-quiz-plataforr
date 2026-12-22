@@ -1,0 +1,4328 @@
+[
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789001",
+    "category": "Pentateuco",
+    "difficulty": "EASY",
+    "question": "Deus criou o mundo em quantos dias, descansando no seguinte?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "6 dias",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "7 dias",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "3 dias",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "4 dias",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 1:31-2:2",
+    "explanation": "Deus concluiu a obra da criação em 6 dias e descansou no sétimo dia.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "criacao",
+      "deus",
+      "genesis"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789002",
+    "category": "Patriarcas",
+    "difficulty": "EASY",
+    "question": "Quem foi instruído por Deus a construir uma arca?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Moisés",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Abraão",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Noé",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Semíramis",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 6:13-14",
+    "explanation": "Deus mandou Noé construir uma arca para salvar sua família e os animais do dilúvio.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "arca",
+      "diluvio",
+      "noe"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789003",
+    "category": "Patriarcas",
+    "difficulty": "MEDIUM",
+    "question": "Qual era o nome do filho da promessa de Abraão e Sara?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Ismael",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Isaque",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Jacó",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Esaú",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 21:3",
+    "explanation": "Isaque foi o filho que nasceu de Abraão e Sara em sua velhice, cumprindo a promessa de Deus.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "abraao",
+      "isaque",
+      "promessa"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789004",
+    "category": "Pentateuco",
+    "difficulty": "EASY",
+    "question": "Quem liderou o povo de Israel na saída do Egito?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Moisés",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Josué",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Arão",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Calebe",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Êxodo 3:10",
+    "explanation": "Deus chamou Moisés para libertar o povo de Israel da escravidão no Egito.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "moises",
+      "egito",
+      "exodo"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789005",
+    "category": "Reis",
+    "difficulty": "EASY",
+    "question": "Quem derrotou o gigante Golias com uma funda e uma pedra?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Saul",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Salomão",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Davi",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Jônatas",
+        "isCorrect": false
+      }
+    ],
+    "reference": "1 Samuel 17:49",
+    "explanation": "Davi, ainda jovem, derrotou o guerreiro filisteu Golias confiando no Senhor.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "davi",
+      "golias",
+      "batalha"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789006",
+    "category": "Reis",
+    "difficulty": "MEDIUM",
+    "question": "Qual rei pediu sabedoria a Deus para governar o povo?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Davi",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Salomão",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Josias",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Ezequias",
+        "isCorrect": false
+      }
+    ],
+    "reference": "1 Reis 3:9",
+    "explanation": "Salomão pediu a Deus um coração compreensivo para julgar o povo com sabedoria.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "salomao",
+      "sabedoria",
+      "reis"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789007",
+    "category": "Profetas",
+    "difficulty": "EASY",
+    "question": "Quem foi engolido por um grande peixe após tentar fugir de Deus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Elias",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Moisés",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Jonas",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Amós",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Jonas 1:17",
+    "explanation": "Jonas foi engolido por um grande peixe e passou três dias e três noites em seu ventre.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "jonas",
+      "peixe",
+      "ninive"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789008",
+    "category": "Daniel",
+    "difficulty": "EASY",
+    "question": "Quem foi lançado na cova dos leões e sobreviveu pela proteção divina?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "José",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Daniel",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Ezequiel",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Jeremias",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Daniel 6:16-22",
+    "explanation": "Daniel foi jogado na cova dos leões por orar a Deus, mas um anjo fechou a boca dos leões.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "daniel",
+      "leoes",
+      "milagre"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789009",
+    "category": "Juízes",
+    "difficulty": "EASY",
+    "question": "Qual juiz de Israel tinha uma força extraordinária ligada ao seu cabelo?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Gideão",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Samuel",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Sansão",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Débora",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Juízes 16:17",
+    "explanation": "Sansão era um nazireu e sua força vinha de Deus, cujo sinal era o seu cabelo nunca cortado.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "sansao",
+      "forca",
+      "juizes"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789010",
+    "category": "Personagens Bíblicos",
+    "difficulty": "MEDIUM",
+    "question": "Qual rainha arriscou sua vida para salvar o povo judeu do extermínio?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Ester",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Rute",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Jezabel",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Mical",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Ester 4:16",
+    "explanation": "A rainha Ester intercedeu junto ao rei Assuero, salvando os judeus da trama de Hamã.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "ester",
+      "rainha",
+      "judeus"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789011",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "Onde Jesus nasceu?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Nazaré",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Jerusalém",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Belém",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Cafarnaum",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 2:1",
+    "explanation": "Jesus nasceu na cidade de Belém da Judeia, cumprindo a profecia de Miqueias.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "jesus",
+      "nascimento",
+      "belem"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789012",
+    "category": "Milagres",
+    "difficulty": "EASY",
+    "question": "Qual foi o primeiro milagre de Jesus registrado no Evangelho de João?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "A multiplicação dos pães",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "A transformação de água em vinho",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "A cura do cego de nascença",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "A cura de um paralítico",
+        "isCorrect": false
+      }
+    ],
+    "reference": "João 2:1-11",
+    "explanation": "Jesus transformou água em vinho em uma festa de casamento em Caná da Galileia.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "milagre",
+      "jesus",
+      "vinho"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789013",
+    "category": "Parábolas",
+    "difficulty": "MEDIUM",
+    "question": "Na parábola do Filho Pródigo, o que o pai fez quando o filho voltou?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "O expulsou de casa",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "O fez trabalhar como servo",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Fez uma grande festa para recebê-lo",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Bartolomeu",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Lucas 15:22-24",
+    "explanation": "O pai o recebeu com alegria, deu-lhe a melhor roupa e fez uma festa.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "parabola",
+      "perdao",
+      "filho prodigo"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789014",
+    "category": "Discípulos",
+    "difficulty": "EASY",
+    "question": "Qual discípulo traiu Jesus por trinta moedas de prata?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Pedro",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Judas Iscariotes",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Tomé",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "André",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 26:14-15",
+    "explanation": "Judas Iscariotes entregou Jesus aos principais sacerdotes por 30 moedas de prata.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "traicao",
+      "judas",
+      "discipulos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789015",
+    "category": "Apóstolos",
+    "difficulty": "EASY",
+    "question": "Qual apóstolo negou Jesus três vezes antes de o galo cantar?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "João",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Tiago",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Pedro",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Mateus",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Lucas 22:60-61",
+    "explanation": "Conforme Jesus havia predito, Pedro O negou três vezes durante Seu julgamento.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "pedro",
+      "negacao",
+      "jesus"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789016",
+    "category": "Milagres",
+    "difficulty": "EASY",
+    "question": "Qual homem Jesus ressuscitou após estar morto por quatro dias?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Jairo",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Lázaro",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Zaqueu",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Marta",
+        "isCorrect": false
+      }
+    ],
+    "reference": "João 11:39-44",
+    "explanation": "Lázaro, irmão de Marta e Maria, foi ressuscitado por Jesus em Betânia.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "milagre",
+      "lazaro",
+      "ressurreicao"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789017",
+    "category": "Atos dos Apóstolos",
+    "difficulty": "EASY",
+    "question": "O que aconteceu no dia de Pentecostes em Jerusalém?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "A ascensão de Jesus ao céu",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "A descida do Espírito Santo",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "A ressurreição de Estêvão",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "A multiplicação dos pães",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 2:1-4",
+    "explanation": "Os discípulos ficaram cheios do Espírito Santo e começaram a falar em outras línguas.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "pentecostes",
+      "espirito santo",
+      "atos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789018",
+    "category": "Apóstolos",
+    "difficulty": "MEDIUM",
+    "question": "Quem ficou cego no caminho para Damasco ao ter um encontro com Jesus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Paulo (Saulo)",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Filipe",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Barnabé",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Pedro",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 9:3-8",
+    "explanation": "Saulo de Tarso perdeu a visão temporariamente após uma luz do céu brilhar sobre ele.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "paulo",
+      "damasco",
+      "conversao"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789019",
+    "category": "Apocalipse",
+    "difficulty": "HARD",
+    "question": "Na ilha de Patmos, quem recebeu a revelação do Apocalipse?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Paulo",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "João",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Tiago",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Lucas",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Apocalipse 1:9",
+    "explanation": "O apóstolo João estava exilado na ilha de Patmos quando teve as visões do Apocalipse.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "apocalipse",
+      "joao",
+      "patmos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789020",
+    "category": "Pentateuco",
+    "difficulty": "EASY",
+    "question": "Quantas pragas Deus enviou ao Egito para que Faraó libertasse os israelitas?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "7",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "10",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "12",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "9",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Êxodo 7-12",
+    "explanation": "Deus enviou 10 pragas sobre o Egito antes de Faraó deixar o povo ir.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "pragas",
+      "egito",
+      "moises"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789021",
+    "category": "Personagens Bíblicos",
+    "difficulty": "MEDIUM",
+    "question": "Qual dos filhos de Jacó foi vendido como escravo pelos próprios irmãos?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Benjamim",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Rúben",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "José",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Efraim",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 37:28",
+    "explanation": "Por inveja, os irmãos de José o venderam a mercadores ismaelitas que iam para o Egito.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "jose",
+      "escravo",
+      "jaco"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789022",
+    "category": "Reis",
+    "difficulty": "HARD",
+    "question": "Qual rei sucedeu Salomão e causou a divisão do reino de Israel?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Roboão",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Jeroboão",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Ezequias",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Uzias",
+        "isCorrect": false
+      }
+    ],
+    "reference": "1 Reis 12:1-16",
+    "explanation": "Roboão se recusou a aliviar os impostos, fazendo com que 10 tribos se rebelassem e formassem o Reino do Norte.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "divisao",
+      "roboao",
+      "israel"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789023",
+    "category": "Profetas",
+    "difficulty": "MEDIUM",
+    "question": "Que profeta subiu ao céu num redemoinho com carros e cavalos de fogo?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Enoque",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Elias",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Eliseu",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Samuel",
+        "isCorrect": false
+      }
+    ],
+    "reference": "2 Reis 2:11",
+    "explanation": "Elias não experimentou a morte natural, sendo levado ao céu de forma milagrosa.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "elias",
+      "arrebatamento",
+      "ceu"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789024",
+    "category": "Parábolas",
+    "difficulty": "EASY",
+    "question": "Na parábola do Bom Samaritano, quem ajudou o homem ferido na estrada?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Um Sacerdote",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Um Levita",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Um Samaritano",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Um mercador",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Lucas 10:33",
+    "explanation": "Apesar da inimizade entre judeus e samaritanos, foi o samaritano quem teve compaixão do ferido.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "samaritano",
+      "parabola",
+      "amor"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789025",
+    "category": "Personagens Bíblicos",
+    "difficulty": "EASY",
+    "question": "Qual é o nome do anjo que anunciou a Maria que ela seria mãe de Jesus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Miguel",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Rafael",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Gabriel",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Rute",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Lucas 1:26-27",
+    "explanation": "O anjo Gabriel foi enviado por Deus para dar a boa nova a Maria.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "anjo",
+      "gabriel",
+      "maria"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789026",
+    "category": "Atos dos Apóstolos",
+    "difficulty": "MEDIUM",
+    "question": "Quem foi o primeiro mártir da igreja cristã, sendo apedrejado por sua fé?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Tiago",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Estêvão",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Filipe",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Cornélio",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 7:59-60",
+    "explanation": "Estêvão foi apedrejado após fazer um discurso perante o Sinédrio, tornando-se o primeiro mártir.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "estevao",
+      "martir",
+      "atos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789027",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "No Sermão do Monte, como Jesus chamou aqueles que promovem a paz?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Filhos de Deus",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Herdeiros da Terra",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Luz do mundo",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Bem-aventurados os misericordiosos",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 5:9",
+    "explanation": "Bem-aventurados os pacificadores, porque serão chamados filhos de Deus.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "srmao",
+      "paz",
+      "bem-aventurancas"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789028",
+    "category": "Cartas Paulinas",
+    "difficulty": "MEDIUM",
+    "question": "De acordo com 1 Coríntios 13, qual é o maior destes três: fé, esperança e amor?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Fé",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Esperança",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Amor",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "A bondade",
+        "isCorrect": false
+      }
+    ],
+    "reference": "1 Coríntios 13:13",
+    "explanation": "Paulo afirma que agora permanecem a fé, a esperança e o amor, mas o maior destes é o amor.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "amor",
+      "paulo",
+      "corintios"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789029",
+    "category": "Pentateuco",
+    "difficulty": "HARD",
+    "question": "Qual era o sinal da aliança que Deus fez com Noé após o dilúvio?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Uma pomba",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "O arco-íris",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "A circuncisão",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Uma oliveira",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 9:13",
+    "explanation": "O arco-íris (ou arco nas nuvens) foi o sinal de que Deus nunca mais destruiria a terra com água.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "alianca",
+      "noe",
+      "arco-iris"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789030",
+    "category": "Milagres",
+    "difficulty": "EASY",
+    "question": "Quantos pães e peixes Jesus usou para alimentar 5.000 homens?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "5 pães e 2 peixes",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "7 pães e 3 peixes",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "2 pães e 5 peixes",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "7 pães e 2 peixes",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 14:17-21",
+    "explanation": "Um menino ofereceu 5 pães e 2 peixes, os quais Jesus multiplicou para alimentar a multidão.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "multiplicacao",
+      "paes",
+      "milagre"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789031",
+    "category": "Juízes",
+    "difficulty": "MEDIUM",
+    "question": "Qual juiz reduziu seu exército a apenas 300 homens para lutar contra os midianitas?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Sansão",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Gideão",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Jefte",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Jefté",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Juízes 7:7",
+    "explanation": "Deus mandou Gideão reduzir o exército para provar que a vitória vinha do Senhor, não do poder humano.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "gideao",
+      "midianitas",
+      "guerra"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789032",
+    "category": "Personagens Bíblicos",
+    "difficulty": "EASY",
+    "question": "Quem era o cobrador de impostos de baixa estatura que subiu numa árvore para ver Jesus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Mateus",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Zaqueu",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Nicodemos",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Bartimeu",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Lucas 19:2-4",
+    "explanation": "Zaqueu, por ser baixo, subiu num sicômoro para conseguir ver Jesus passando.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "zaqueu",
+      "arvore",
+      "conversao"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789033",
+    "category": "Profetas",
+    "difficulty": "HARD",
+    "question": "Qual profeta teve a visão de um vale de ossos secos que ganharam vida?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Isaías",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Jeremias",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Ezequiel",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Amós",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Ezequiel 37:1-10",
+    "explanation": "Ezequiel profetizou sobre os ossos secos, simbolizando a restauração da nação de Israel.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "ossos",
+      "ezequiel",
+      "visao"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789034",
+    "category": "Parábolas",
+    "difficulty": "MEDIUM",
+    "question": "Na parábola do Semeador, o que representa a semente que caiu à beira do caminho?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Aquele que ouve a palavra e não a compreende",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Aquele que recebe a palavra com alegria mas desiste",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Aquele sufocado pelas riquezas",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Aquele que perde a palavra por causa da perseguição",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 13:19",
+    "explanation": "Jesus explicou que a semente à beira do caminho é quem ouve e não entende, e o maligno rouba o que foi semeado.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "semeador",
+      "parabola",
+      "semente"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789035",
+    "category": "Atos dos Apóstolos",
+    "difficulty": "MEDIUM",
+    "question": "Onde os discípulos foram chamados de cristãos pela primeira vez?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Jerusalém",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Antioquia",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Roma",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Filipos",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 11:26",
+    "explanation": "Foi na cidade de Antioquia que os seguidores de Jesus receberam pela primeira vez o nome de cristãos.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "cristaos",
+      "antioquia",
+      "atos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789036",
+    "category": "Cartas Paulinas",
+    "difficulty": "HARD",
+    "question": "Quais são os componentes da armadura de Deus que Paulo descreve em Efésios 6?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Coroa de espinhos, espada e manto",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Cinto da verdade, couraça da justiça, capacete da salvação...",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Vara, cajado, funda e pedras",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "A couraça da fé e o capacete da justiça",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Efésios 6:14-17",
+    "explanation": "Paulo lista cinto da verdade, couraça da justiça, calçados do evangelho, escudo da fé, capacete da salvação e espada do Espírito.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "armadura",
+      "paulo",
+      "efesios"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789037",
+    "category": "Apocalipse",
+    "difficulty": "MEDIUM",
+    "question": "Quais são as duas cidades citadas no Apocalipse cujas igrejas não receberam censuras?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Éfeso e Laodiceia",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Esmirna e Filadélfia",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Pérgamo e Tiatira",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Éfeso e Esmirna",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Apocalipse 2-3",
+    "explanation": "Apenas as igrejas de Esmirna e Filadélfia receberam apenas elogios de Jesus nas sete cartas.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "igrejas",
+      "apocalipse",
+      "esmirna"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789038",
+    "category": "Milagres",
+    "difficulty": "EASY",
+    "question": "Quem caminhou sobre as águas em direção a Jesus, mas começou a afundar por duvidar?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "João",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Pedro",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "André",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Tiago",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 14:28-30",
+    "explanation": "Pedro andou sobre a água, mas, ao reparar no vento forte, teve medo e começou a afundar.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "pedro",
+      "aguas",
+      "milagre"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789039",
+    "category": "Evangelhos",
+    "difficulty": "MEDIUM",
+    "question": "Qual dos fariseus foi visitar Jesus durante a noite para conversar sobre o novo nascimento?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Nicodemos",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Caifás",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Pilatos",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "José de Arimateia",
+        "isCorrect": false
+      }
+    ],
+    "reference": "João 3:1-2",
+    "explanation": "Nicodemos era uma autoridade entre os judeus e procurou Jesus à noite para entender Seus ensinamentos.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "nicodemos",
+      "nascimento",
+      "fariseu"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789040",
+    "category": "Pentateuco",
+    "difficulty": "EASY",
+    "question": "Quais tábuas Deus entregou a Moisés no Monte Sinai?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "As Tábuas dos Dez Mandamentos",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "As Tábuas do Éden",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "As Tábuas de Salomão",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "As Tábuas do Pacto de Davi",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Êxodo 24:12",
+    "explanation": "Deus deu a Moisés duas tábuas de pedra contendo os Dez Mandamentos escritos por Ele.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "mandamentos",
+      "moises",
+      "sinai"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789041",
+    "category": "Reis",
+    "difficulty": "HARD",
+    "question": "Quem era o capitão do exército sírio que foi curado de lepra ao mergulhar sete vezes no rio Jordão?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Geazi",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Naamã",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Hazael",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Ben-Hadade",
+        "isCorrect": false
+      }
+    ],
+    "reference": "2 Reis 5:14",
+    "explanation": "Naamã seguiu as instruções do profeta Eliseu e foi curado de sua enfermidade.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "naama",
+      "lepra",
+      "eliseu"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789042",
+    "category": "Personagens Bíblicos",
+    "difficulty": "MEDIUM",
+    "question": "Quem era a mulher moabita que disse à sua sogra: 'Onde quer que fores, irei eu'?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Orfa",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Raabe",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Rute",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Mara",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Rute 1:16",
+    "explanation": "Rute demonstrou extrema lealdade à sua sogra Noemi, decidindo seguir o Deus de Israel.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "rute",
+      "noemi",
+      "lealdade"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789043",
+    "category": "Profetas",
+    "difficulty": "EASY",
+    "question": "Qual profeta foi lançado numa cova de leões pelo rei Dario?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Jeremias",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Ezequiel",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Daniel",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Isaías",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Daniel 6:16",
+    "explanation": "Daniel foi lançado aos leões por continuar a orar a Deus, mas foi protegido.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "daniel",
+      "leoes",
+      "profetas"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789044",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "O que Jesus usou para lavar os pés de seus discípulos na Última Ceia?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Água e uma bacia",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Óleo perfumado",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Vinho",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Óleo e um pano",
+        "isCorrect": false
+      }
+    ],
+    "reference": "João 13:4-5",
+    "explanation": "Jesus derramou água numa bacia e começou a lavar os pés dos discípulos, ensinando humildade.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "lava pes",
+      "humildade",
+      "jesus"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789045",
+    "category": "Milagres",
+    "difficulty": "MEDIUM",
+    "question": "O que aconteceu quando Jesus curou dez leprosos?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Todos voltaram para agradecer",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Apenas um voltou para agradecer",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Nenhum voltou",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Todos foram curados, mas nenhum voltou",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Lucas 17:15-16",
+    "explanation": "Dos dez leprosos curados, apenas um, que era samaritano, voltou para dar glória a Deus.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "gratidao",
+      "leprosos",
+      "milagre"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789046",
+    "category": "Parábolas",
+    "difficulty": "EASY",
+    "question": "Na parábola da ovelha perdida, quantas ovelhas o pastor deixa no campo para buscar a perdida?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "99",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "50",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "10",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "100",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Lucas 15:4",
+    "explanation": "O pastor deixa as noventa e nove ovelhas no deserto e vai atrás daquela que se perdeu.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "ovelha",
+      "pastor",
+      "parabola"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789047",
+    "category": "Pentateuco",
+    "difficulty": "MEDIUM",
+    "question": "Qual era o nome da esposa de Abraão antes de Deus mudar o seu nome?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Hagar",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Rebeca",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Sarai",
+        "isCorrect": true
+      },
+      {
+        "id": "d",
+        "description": "Raquel",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 17:15",
+    "explanation": "Deus mudou o nome de Sarai para Sara, que significa 'princesa'.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "sara",
+      "abraao",
+      "nomes"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789048",
+    "category": "Personagens Bíblicos",
+    "difficulty": "HARD",
+    "question": "Quem era o sacerdote e juiz cujos filhos, Hofni e Fineias, eram corruptos?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Esdras",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Eli",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Samuel",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Arão",
+        "isCorrect": false
+      }
+    ],
+    "reference": "1 Samuel 2:12",
+    "explanation": "O sacerdote Eli falhou em disciplinar seus filhos perversos, resultando no julgamento divino de sua família.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "eli",
+      "sacerdote",
+      "corrupcao"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789049",
+    "category": "Apocalipse",
+    "difficulty": "MEDIUM",
+    "question": "No livro do Apocalipse, qual animal é símbolo de Jesus, descrito como aquele que abre os sete selos?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "A Águia",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "O Leão da tribo de Judá / O Cordeiro",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "O Touro",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "A águia e o cavalo",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Apocalipse 5:5-6",
+    "explanation": "Jesus é chamado de o Leão da tribo de Judá e aparece como um Cordeiro que foi morto.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "cordeiro",
+      "leao",
+      "apocalipse"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "673f4e1a-1b1a-4c22-984e-123456789050",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "Qual foi a profissão de Mateus antes de ser chamado para ser discípulo de Jesus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Pescador",
+        "isCorrect": false
+      },
+      {
+        "id": "b",
+        "description": "Cobrador de impostos (publicano)",
+        "isCorrect": true
+      },
+      {
+        "id": "c",
+        "description": "Carpinteiro",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Ferreiro",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 9:9",
+    "explanation": "Mateus, também chamado de Levi, estava na coletoria de impostos quando Jesus o chamou.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "mateus",
+      "impostos",
+      "discipulos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "64182bea-3e40-4aba-a717-13d1bfa65e8a",
+    "category": "Antigo Testamento",
+    "difficulty": "EASY",
+    "question": "Quem sucedeu Moisés na liderança do povo de Israel?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Josué",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Arão",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Calebe",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Gideão",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Josué 1:1-2",
+    "explanation": "Após a morte de Moisés, Deus chamou Josué para conduzir o povo à terra prometida.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "josue",
+      "moises",
+      "lideranca"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "1c93378c-a870-41f5-b40e-e852f8b4843a",
+    "category": "Patriarcas",
+    "difficulty": "MEDIUM",
+    "question": "Que visão Jacó teve durante uma viagem, em um sonho?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Uma escada que ligava a terra ao céu",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Um vale de ossos secos",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Um candelabro de sete braços",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Um livro com sete selos",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 28:10-17",
+    "explanation": "No sonho, Jacó viu uma escada que alcançava o céu, com anjos subindo e descendo por ela.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "jaco",
+      "sonho",
+      "escada"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "69277e9e-18e9-4dfc-ae23-18df4a4b4e60",
+    "category": "Pentateuco",
+    "difficulty": "EASY",
+    "question": "Qual era o nome da irmã de Moisés?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Miriã",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Débora",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Abigail",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Mical",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Êxodo 15:20",
+    "explanation": "Miriã é apresentada como profetisa e irmã de Moisés e Arão.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "miria",
+      "moises",
+      "familia"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "01c12cd9-85f7-4fae-9da9-f50ad3fea619",
+    "category": "Pentateuco",
+    "difficulty": "EASY",
+    "question": "Que alimento Deus enviou ao povo de Israel durante a caminhada pelo deserto?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Maná",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Azeitonas",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Peixes assados diariamente",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Uvas",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Êxodo 16:14-15",
+    "explanation": "Os israelitas chamaram de maná o alimento que apareceu sobre o solo pela manhã.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "mana",
+      "deserto",
+      "exodo"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "a30f92e9-44b1-4595-9bb3-1741d00bffb7",
+    "category": "Patriarcas",
+    "difficulty": "EASY",
+    "question": "Quem foi a esposa de Isaque?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Rebeca",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Raquel",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Lia",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Tamar",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 24:67",
+    "explanation": "Rebeca tornou-se esposa de Isaque depois que o servo de Abraão a encontrou.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "isaque",
+      "rebeca",
+      "patriarcas"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "a21cfb3d-315c-4333-88bc-81fc1ebc8591",
+    "category": "Patriarcas",
+    "difficulty": "MEDIUM",
+    "question": "Qual filho de Jacó é apresentado como seu primogênito?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Rúben",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "José",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Benjamim",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Judá",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 29:32; 35:23",
+    "explanation": "Rúben foi o primeiro filho de Jacó e Lia.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "jaco",
+      "ruben",
+      "familia"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "04ba382d-b782-478e-a495-049ff27adbcb",
+    "category": "Patriarcas",
+    "difficulty": "MEDIUM",
+    "question": "Quem interpretou os sonhos do faraó sobre as vacas e as espigas?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "José",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Moisés",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Daniel",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Arão",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 41:15-30",
+    "explanation": "José explicou que os sonhos anunciavam sete anos de fartura seguidos por sete anos de fome.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "jose",
+      "farao",
+      "sonhos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "0cbb98f2-8df2-4db1-80d0-bd13e925bf98",
+    "category": "Antigo Testamento",
+    "difficulty": "EASY",
+    "question": "Qual cidade teve suas muralhas derrubadas depois que Israel a rodeou conforme a instrução de Deus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Jericó",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Nínive",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Belém",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Samaria",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Josué 6:15-20",
+    "explanation": "Depois da marcha e do toque das trombetas, o povo gritou e as muralhas de Jericó caíram.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "jerico",
+      "josue",
+      "muralhas"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "fc8e876a-2d23-4640-b254-acb553a98944",
+    "category": "Reis",
+    "difficulty": "MEDIUM",
+    "question": "Qual rainha visitou Salomão para testar sua sabedoria com perguntas difíceis?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "A rainha de Sabá",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "A rainha Ester",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "A rainha Jezabel",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "A rainha Atalia",
+        "isCorrect": false
+      }
+    ],
+    "reference": "1 Reis 10:1-3",
+    "explanation": "A rainha de Sabá foi a Jerusalém para avaliar a sabedoria e a prosperidade de Salomão.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "salomao",
+      "rainha",
+      "saba"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "c70fc9bb-0e5f-4096-a23d-1862b3f869a0",
+    "category": "Profetas",
+    "difficulty": "HARD",
+    "question": "Qual profeta confrontou o rei Davi depois de seu pecado envolvendo Urias e Bate-Seba?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Natã",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Elias",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Miqueias",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Ageu",
+        "isCorrect": false
+      }
+    ],
+    "reference": "2 Samuel 12:1-7",
+    "explanation": "Natã contou uma parábola a Davi e o levou a reconhecer a gravidade de seu pecado.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "natan",
+      "davi",
+      "profeta"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "57800b2d-8797-4dc5-82da-5579933b3638",
+    "category": "Profetas",
+    "difficulty": "MEDIUM",
+    "question": "Qual profeta desafiou os profetas de Baal no monte Carmelo?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Elias",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Eliseu",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Jeremias",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Ezequiel",
+        "isCorrect": false
+      }
+    ],
+    "reference": "1 Reis 18:20-39",
+    "explanation": "No monte Carmelo, Elias propôs uma prova para mostrar quem era o verdadeiro Deus.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "elias",
+      "carmelo",
+      "baal"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "f305850c-007e-4000-be7d-24982c69629b",
+    "category": "Profetas",
+    "difficulty": "MEDIUM",
+    "question": "Quem sucedeu Elias no ministério profético?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Eliseu",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Isaías",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Amós",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Oseias",
+        "isCorrect": false
+      }
+    ],
+    "reference": "2 Reis 2:9-15",
+    "explanation": "Eliseu pediu porção dobrada do espírito de Elias e continuou seu ministério profético.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "eliseu",
+      "elias",
+      "profetas"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "c6fc7911-3387-4041-be4c-30ce0cac0a49",
+    "category": "Profetas",
+    "difficulty": "HARD",
+    "question": "Qual profeta anunciou que um governante de Israel sairia de Belém-Efrata?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Miqueias",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Habacuque",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Sofonias",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Ageu",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Miqueias 5:2",
+    "explanation": "Miqueias anunciou que de Belém-Efrata sairia aquele que governaria Israel.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "miqueias",
+      "belem",
+      "profecia"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "f14a6d44-a56e-4698-961a-1e2ea9653340",
+    "category": "Profetas",
+    "difficulty": "HARD",
+    "question": "Qual profeta recebeu a ordem de se casar com Gômer como parte de uma mensagem simbólica?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Oseias",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Joel",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Naum",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Zacarias",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Oseias 1:2-3",
+    "explanation": "A vida familiar de Oseias foi usada como sinal para transmitir uma mensagem ao povo de Israel.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "oseias",
+      "gomer",
+      "profeta"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "e719b2f1-db72-4e23-a925-8d36e857b714",
+    "category": "Antigo Testamento",
+    "difficulty": "MEDIUM",
+    "question": "Qual mulher ajudou os espias israelitas escondendo-os em Jericó?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Raabe",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Jael",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Dalila",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Mical",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Josué 2:1-6",
+    "explanation": "Raabe escondeu os espias e os ajudou a escapar das autoridades da cidade.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "raabe",
+      "espias",
+      "jerico"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "b6d892f8-7d0f-40ed-bada-38d6f9fd95f2",
+    "category": "Pentateuco",
+    "difficulty": "EASY",
+    "question": "Qual foi o primeiro filho de Adão e Eva mencionado na Bíblia?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Caim",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Abel",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Sete",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Enos",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gênesis 4:1",
+    "explanation": "Eva deu à luz Caim e, depois, teve Abel, seu irmão.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "caim",
+      "adao",
+      "eva"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "7648755c-a131-4a72-b4c6-02bc58e99980",
+    "category": "Reis",
+    "difficulty": "MEDIUM",
+    "question": "Que instrumento Davi tocava para aliviar Saul quando este era atormentado?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Harpa ou lira",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Tambor de guerra",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Trombeta de prata",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Flauta de barro",
+        "isCorrect": false
+      }
+    ],
+    "reference": "1 Samuel 16:23",
+    "explanation": "Davi tocava o instrumento e Saul se acalmava, sentindo alívio.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "davi",
+      "saul",
+      "musica"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "7b0108d3-574e-494a-a520-049690853e1b",
+    "category": "Daniel",
+    "difficulty": "HARD",
+    "question": "Quem interpretou a escrita misteriosa que apareceu durante o banquete do rei Belsazar?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Daniel",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Esdras",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Neemias",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Ezequiel",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Daniel 5:25-28",
+    "explanation": "Daniel interpretou a inscrição como anúncio do julgamento do reino de Belsazar.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "daniel",
+      "belsazar",
+      "interpretacao"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "f81560fb-fa56-4714-8e26-9163737bd9aa",
+    "category": "Antigo Testamento",
+    "difficulty": "MEDIUM",
+    "question": "Qual escriba é conhecido por ensinar a Lei do Senhor aos israelitas que retornaram do exílio?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Esdras",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Neemias",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Ester",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Mardoqueu",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Esdras 7:6, 10",
+    "explanation": "Esdras era escriba e havia preparado o coração para estudar, praticar e ensinar a Lei.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "esdras",
+      "lei",
+      "exilio"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "80690c70-3a3f-4434-a519-210ca00f3d37",
+    "category": "Personagens Bíblicos",
+    "difficulty": "EASY",
+    "question": "Como se chamava a sogra de Rute?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Noemi",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Orfa",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Ana",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Abigail",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Rute 1:3-4, 16",
+    "explanation": "Noemi era a sogra de Rute, que escolheu acompanhá-la de volta a Belém.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "rute",
+      "noemi",
+      "familia"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "a295863e-c87a-4c53-85cc-3190ee0623b7",
+    "category": "Reis",
+    "difficulty": "MEDIUM",
+    "question": "Qual rainha, esposa do rei Acabe, promoveu o culto a Baal em Israel?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Jezabel",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Ester",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Bate-Seba",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Vasti",
+        "isCorrect": false
+      }
+    ],
+    "reference": "1 Reis 16:31-33",
+    "explanation": "Jezabel era esposa de Acabe e promoveu o culto a Baal durante o reinado dele.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "jezabel",
+      "acabe",
+      "reis"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "f69ed84e-3997-495d-981c-84c220dcd308",
+    "category": "Profetas",
+    "difficulty": "EASY",
+    "question": "Para qual cidade Jonas foi enviado a anunciar a mensagem de Deus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Nínive",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Társis",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Jericó",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Damasco",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Jonas 1:1-2; 3:1-5",
+    "explanation": "Deus enviou Jonas a Nínive para anunciar que a maldade da cidade havia chegado à sua presença.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "jonas",
+      "ninive",
+      "missao"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "c1734661-9d59-40a2-b1c1-e9ad602bb2d1",
+    "category": "Reis",
+    "difficulty": "HARD",
+    "question": "Qual rei recebeu a promessa de mais quinze anos de vida depois de orar a Deus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Ezequias",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Josias",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Acaz",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Roboão",
+        "isCorrect": false
+      }
+    ],
+    "reference": "2 Reis 20:1-6",
+    "explanation": "Depois da oração de Ezequias, Deus enviou Isaías para anunciar que seus dias seriam prolongados em quinze anos.",
+    "xpReward": 100,
+    "difficultyScore": 50,
+    "tags": [
+      "ezequias",
+      "oracao",
+      "cura"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "3e7627e6-d009-415e-9b93-27e5e106fc39",
+    "category": "Daniel",
+    "difficulty": "MEDIUM",
+    "question": "Qual rei teve um sonho com uma grande estátua que Daniel interpretou?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Nabucodonosor",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Ciro",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Dario",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Belsazar",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Daniel 2:1, 31-45",
+    "explanation": "Daniel revelou e interpretou o sonho de Nabucodonosor sobre uma grande estátua formada por diferentes materiais.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "daniel",
+      "nabucodonosor",
+      "sonho"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "4195b7ed-981a-4dd1-a786-d54f6929281b",
+    "category": "Antigo Testamento",
+    "difficulty": "MEDIUM",
+    "question": "Qual império levou Daniel e outros jovens de Judá para o exílio?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Babilônico",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Romano",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Assírio",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Egípcio",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Daniel 1:1-6",
+    "explanation": "O rei da Babilônia levou jovens de Judá para servir em sua corte.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "daniel",
+      "babilonia",
+      "exilio"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "a3ef9793-1046-44e8-8efa-896ebeb0c417",
+    "category": "Novo Testamento",
+    "difficulty": "EASY",
+    "question": "Qual era o nome do pai de João Batista?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Zacarias",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Simeão",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Joaquim",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Cleopas",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Lucas 1:5, 13",
+    "explanation": "O anjo Gabriel anunciou a Zacarias que sua esposa Isabel teria um filho chamado João.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "joao-batista",
+      "zacarias",
+      "lucas"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "7838d4cc-3999-473e-baec-eed70c7825c9",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "Quem chamou Jesus de “Cordeiro de Deus” ao vê-lo aproximar-se?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "João Batista",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Pedro",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Nicodemos",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Pilatos",
+        "isCorrect": false
+      }
+    ],
+    "reference": "João 1:29",
+    "explanation": "João Batista apontou para Jesus e o identificou como o Cordeiro de Deus que tira o pecado do mundo.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "jesus",
+      "joao-batista",
+      "cordeiro"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "70c7e03d-9bfa-4b56-8f3f-e9057e4ec73a",
+    "category": "Milagres",
+    "difficulty": "MEDIUM",
+    "question": "Na multiplicação dos quatro mil, quantos pães foram usados antes de Jesus agradecer e distribuí-los?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Sete pães",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Cinco pães",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Doze pães",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Três pães",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 15:34-38",
+    "explanation": "Na narrativa da alimentação dos quatro mil, os discípulos tinham sete pães e alguns peixinhos.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "milagre",
+      "paes",
+      "quatro-mil"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "abfd95fa-82fe-4765-8cae-d2100bda41d7",
+    "category": "Apóstolos",
+    "difficulty": "EASY",
+    "question": "Qual era o nome do irmão de André?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Simão Pedro",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Tiago Maior",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Filipe",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Tomé",
+        "isCorrect": false
+      }
+    ],
+    "reference": "João 1:40-42",
+    "explanation": "André encontrou seu irmão Simão e o levou até Jesus; Simão recebeu o nome de Cefas, isto é, Pedro.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "andre",
+      "pedro",
+      "apostolos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "da45f284-e20a-4817-84eb-5e62eb784f3d",
+    "category": "Evangelhos",
+    "difficulty": "MEDIUM",
+    "question": "Quem pediu a Pilatos autorização para retirar o corpo de Jesus da cruz?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "José de Arimateia",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Simão de Cirene",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Zaqueu",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Bartimeu",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Marcos 15:42-46",
+    "explanation": "José de Arimateia foi a Pilatos e pediu o corpo de Jesus para sepultá-lo.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "jose-arimateia",
+      "sepultamento",
+      "jesus"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "5163cb87-6028-4a3a-b1d4-ecdcf53e3222",
+    "category": "Apóstolos",
+    "difficulty": "MEDIUM",
+    "question": "Quem foi escolhido para ocupar o lugar de Judas Iscariotes entre os apóstolos?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Matias",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Barnabé",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Silas",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Estêvão",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 1:23-26",
+    "explanation": "Após a oração e o sorteio descritos em Atos, Matias foi contado com os onze apóstolos.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "matias",
+      "judas",
+      "atos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "3bffd44b-1384-4f13-832e-68625878edd7",
+    "category": "Apóstolos",
+    "difficulty": "MEDIUM",
+    "question": "Quem batizou o oficial etíope depois de lhe explicar a passagem do profeta Isaías?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Filipe",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Pedro",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Paulo",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Barnabé",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 8:26-40",
+    "explanation": "Filipe explicou a passagem das Escrituras ao oficial e o batizou quando encontraram água.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "filipe",
+      "etiope",
+      "batismo"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "bf5fa2bf-a10e-4455-bf33-59df8527a5e5",
+    "category": "Atos dos Apóstolos",
+    "difficulty": "MEDIUM",
+    "question": "Em qual ilha Paulo e seus companheiros chegaram depois do naufrágio descrito no final de Atos?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Malta",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Creta",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Chipre",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Patmos",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 28:1",
+    "explanation": "Depois de chegar à terra em segurança, o grupo descobriu que a ilha se chamava Malta.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "paulo",
+      "malta",
+      "naufragio"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "f66bbda3-6424-4d74-9fa0-1f1d577e49c6",
+    "category": "Atos dos Apóstolos",
+    "difficulty": "MEDIUM",
+    "question": "Qual casal mentiu sobre o valor obtido com a venda de uma propriedade?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Ananias e Safira",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Áquila e Priscila",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Zacarias e Isabel",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Herodes e Herodias",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 5:1-10",
+    "explanation": "Ananias e Safira retiveram parte do valor e apresentaram uma informação enganosa à comunidade.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "ananias",
+      "safira",
+      "atos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "440cf50c-2452-4415-8f88-ec71cc829e20",
+    "category": "Novo Testamento",
+    "difficulty": "MEDIUM",
+    "question": "Quem é chamado por Paulo de “médico amado” em sua carta aos Colossenses?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Lucas",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Marcos",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Timóteo",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Tito",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Colossenses 4:14",
+    "explanation": "Paulo envia saudações de Lucas, a quem chama de médico amado.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "lucas",
+      "paulo",
+      "cartas"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "3f2cdba1-0ba3-4c26-b55f-a4f4de67cc50",
+    "category": "Novo Testamento",
+    "difficulty": "EASY",
+    "question": "Segundo Romanos 6:23, qual é o salário do pecado?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "A morte",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "A sabedoria",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "A riqueza",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "A longevidade",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Romanos 6:23",
+    "explanation": "Paulo contrasta o salário do pecado, que é a morte, com o dom gratuito de Deus, a vida eterna em Cristo.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "romanos",
+      "pecado",
+      "vida-eterna"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "53702bda-8340-4850-9817-116925f819a1",
+    "category": "Novo Testamento",
+    "difficulty": "MEDIUM",
+    "question": "Qual é o primeiro fruto do Espírito listado em Gálatas 5:22?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Amor",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Paciência",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Domínio próprio",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Bondade",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Gálatas 5:22-23",
+    "explanation": "A lista dos frutos do Espírito em Gálatas começa com o amor.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "galatas",
+      "fruto-do-espirito",
+      "amor"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "f3ee0129-916f-49d7-9ba3-51468dea99d2",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "Qual discípulo quis ver as marcas dos cravos antes de acreditar que Jesus havia ressuscitado?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Tomé",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "André",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Mateus",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Filipe",
+        "isCorrect": false
+      }
+    ],
+    "reference": "João 20:24-29",
+    "explanation": "Tomé não estava presente na primeira aparição relatada e pediu para ver as marcas de Jesus.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "tome",
+      "ressurreicao",
+      "discipulos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "4fa709f0-d369-43e5-8bf7-5aa6b32e4bf8",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "Quem era o governador romano que entregou Jesus para ser crucificado?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Pôncio Pilatos",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Herodes Agripa",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "César Augusto",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Quirino",
+        "isCorrect": false
+      }
+    ],
+    "reference": "João 19:14-16",
+    "explanation": "Pilatos, governador romano, entregou Jesus para ser crucificado após o julgamento.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "pilatos",
+      "paixao",
+      "jesus"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "1c6417cf-6315-4fc3-be8e-de2ea1787ddb",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "Como se chamava o jardim onde Jesus orou antes de ser preso?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Getsêmani",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Éden",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Carmelo",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Siloé",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 26:36-46",
+    "explanation": "Jesus foi com os discípulos a um lugar chamado Getsêmani e ali orou antes de sua prisão.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "getsemani",
+      "oracao",
+      "prisao"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "34590ab1-f3f1-46b7-9ba0-0ad7c70eaa2a",
+    "category": "Evangelhos",
+    "difficulty": "MEDIUM",
+    "question": "Quem foi obrigado pelos soldados a carregar a cruz de Jesus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Simão de Cirene",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "José de Arimateia",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Nicodemos",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Bartimeu",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Lucas 23:26",
+    "explanation": "Os soldados requisitaram Simão de Cirene, que vinha do campo, para carregar a cruz atrás de Jesus.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "simao-de-cirene",
+      "cruz",
+      "paixao"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "c611ffac-8b13-43b3-b955-b68231baaab5",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "Qual era o nome da irmã de Marta e de Lázaro?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Maria",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Salomé",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Joana",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Susana",
+        "isCorrect": false
+      }
+    ],
+    "reference": "João 11:1-2",
+    "explanation": "Maria e Marta eram irmãs de Lázaro, que vivia em Betânia.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "maria",
+      "marta",
+      "lazaro"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "0997197a-1ad8-4445-a336-6187e62da093",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "Qual Evangelho começa com as palavras “No princípio era o Verbo”?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "João",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Mateus",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Marcos",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Lucas",
+        "isCorrect": false
+      }
+    ],
+    "reference": "João 1:1",
+    "explanation": "O Evangelho segundo João inicia identificando o Verbo que estava com Deus e era Deus.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "evangelho-de-joao",
+      "verbo",
+      "inicio"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "c06b7f61-947f-4eb2-92cd-257d72bf7d31",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "Durante quantos dias e noites Jesus jejuou no deserto antes de ser tentado?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Quarenta",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Sete",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Doze",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Vinte",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 4:1-2",
+    "explanation": "Jesus jejuou quarenta dias e quarenta noites no deserto antes das tentações narradas por Mateus.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "jesus",
+      "deserto",
+      "jejum"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "6ca37848-e84f-41b8-8ecd-4b591f5d68c6",
+    "category": "Evangelhos",
+    "difficulty": "MEDIUM",
+    "question": "Quais presentes os magos ofereceram ao menino Jesus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Ouro, incenso e mirra",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Prata, trigo e azeite",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Pão, vinho e sal",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Linho, cobre e pedras preciosas",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 2:11",
+    "explanation": "Os magos abriram seus tesouros e ofereceram ouro, incenso e mirra.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "magos",
+      "nascimento-de-jesus",
+      "presentes"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "a7549825-f47d-41e2-b3dc-580094b6aaa2",
+    "category": "Evangelhos",
+    "difficulty": "EASY",
+    "question": "Sob qual forma o Espírito de Deus desceu sobre Jesus em seu batismo, segundo os Evangelhos?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Como uma pomba",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Como uma chama sobre sua cabeça",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Como uma águia",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Como uma estrela",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 3:16; Marcos 1:10",
+    "explanation": "Os relatos descrevem o Espírito de Deus descendo como pomba sobre Jesus.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "batismo-de-jesus",
+      "espirito-santo",
+      "pomba"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "82355293-7338-49f5-b34b-677e58b5387e",
+    "category": "Apocalipse",
+    "difficulty": "MEDIUM",
+    "question": "Quantas igrejas recebem mensagens nas cartas do início do Apocalipse?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Sete",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Doze",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Quarenta",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Três",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Apocalipse 1:11; capítulos 2–3",
+    "explanation": "O Apocalipse registra mensagens destinadas a sete igrejas da Ásia.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "apocalipse",
+      "igrejas",
+      "sete"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "4d69ed4a-eb9b-4d11-94e6-46b18b886906",
+    "category": "Atos dos Apóstolos",
+    "difficulty": "MEDIUM",
+    "question": "Qual apóstolo teve a visão de um lençol que descia do céu com vários animais?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Pedro",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Paulo",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "João",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Tiago",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 10:9-16",
+    "explanation": "Pedro teve a visão enquanto orava no terraço, antes da chegada dos mensageiros de Cornélio.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "pedro",
+      "visao",
+      "cornelio"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "52e4b96e-4c67-4227-85b6-33c83e6d5680",
+    "category": "Apóstolos",
+    "difficulty": "EASY",
+    "question": "Qual era a profissão de Pedro e André antes de seguirem Jesus?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Pescadores",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Cobradores de impostos",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Carpinteiros",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Soldados",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 4:18-20",
+    "explanation": "Pedro e André estavam lançando uma rede ao mar, pois trabalhavam como pescadores.",
+    "xpReward": 20,
+    "difficultyScore": 10,
+    "tags": [
+      "pedro",
+      "andre",
+      "pescadores"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "643317b1-12d2-46be-b9c1-448ce5a481b6",
+    "category": "Atos dos Apóstolos",
+    "difficulty": "MEDIUM",
+    "question": "Quem acompanhou Paulo e cantou com ele na prisão de Filipos?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Silas",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Tito",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Apolo",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Timóteo",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 16:22-25",
+    "explanation": "Paulo e Silas oravam e cantavam hinos a Deus enquanto os outros presos os ouviam.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "paulo",
+      "silas",
+      "filipos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "193e4a4d-790b-4764-824a-a4a5bb15231f",
+    "category": "Atos dos Apóstolos",
+    "difficulty": "MEDIUM",
+    "question": "Qual centurião romano recebeu Pedro em sua casa em Cesareia?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Cornélio",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Júlio",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Cláudio",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Longino",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Atos 10:1-8, 24-33",
+    "explanation": "Cornélio era centurião e enviou mensageiros para chamar Pedro após receber uma orientação em visão.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "cornelio",
+      "pedro",
+      "cesareia"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "1bac355f-4e6d-41fa-8e28-59a15fbfcd09",
+    "category": "Evangelhos",
+    "difficulty": "MEDIUM",
+    "question": "Na parábola das duas casas, o que fez o homem prudente para construir sua casa?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Construiu sobre a rocha",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Construiu sobre a areia",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Construiu sobre um barco",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Construiu dentro de uma caverna",
+        "isCorrect": false
+      }
+    ],
+    "reference": "Mateus 7:24-25",
+    "explanation": "Jesus compara quem ouve e pratica suas palavras a um homem prudente que constrói sobre a rocha.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "parabola",
+      "rocha",
+      "ensinamentos"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  },
+  {
+    "id": "465beb74-c697-4890-bd78-a3241e735dc6",
+    "category": "Novo Testamento",
+    "difficulty": "MEDIUM",
+    "question": "Segundo 1 Coríntios 13, quais três virtudes permanecem, sendo a maior delas o amor?",
+    "alternatives": [
+      {
+        "id": "a",
+        "description": "Fé, esperança e amor",
+        "isCorrect": true
+      },
+      {
+        "id": "b",
+        "description": "Força, coragem e honra",
+        "isCorrect": false
+      },
+      {
+        "id": "c",
+        "description": "Lei, tradição e conhecimento",
+        "isCorrect": false
+      },
+      {
+        "id": "d",
+        "description": "Jejum, silêncio e riqueza",
+        "isCorrect": false
+      }
+    ],
+    "reference": "1 Coríntios 13:13",
+    "explanation": "Paulo afirma que permanecem a fé, a esperança e o amor, e que o maior desses é o amor.",
+    "xpReward": 50,
+    "difficultyScore": 30,
+    "tags": [
+      "paulo",
+      "corintios",
+      "amor"
+    ],
+    "stats": {
+      "timesPlayed": 0,
+      "correctRate": 0,
+      "averageAnswerTime": 0
+    }
+  }
+]

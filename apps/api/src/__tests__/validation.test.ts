@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   loginSchema,
   registerSchema,
+  questionSchema,
   updateProfileSchema,
   submitMatchSchema,
 } from "@bible-quiz/shared-validation";
@@ -85,6 +86,43 @@ describe("Schemas de Validação Compartilhados", () => {
       ],
     });
     assert.equal(invalidUuid.success, false);
+  });
+
+  it("questionSchema deve validar dificuldade válida e retornar mensagem customizada quando inválida", () => {
+    const valid = questionSchema.safeParse({
+      title: "Quem construiu a arca?",
+      difficulty: "EASY",
+      categoryId: "550e8400-e29b-41d4-a716-446655440000",
+      reference: "Gênesis 6:14",
+      explanation: "Deus instruiu Noé a construir a arca antes do dilúvio.",
+      xpReward: 50,
+      difficultyScore: 10,
+      tags: ["pentateuco"],
+      alternatives: [
+        { description: "Noé", isCorrect: true },
+        { description: "Moisés", isCorrect: false },
+      ],
+    });
+    assert.equal(valid.success, true);
+
+    const invalidDifficulty = questionSchema.safeParse({
+      title: "Quem construiu a arca?",
+      difficulty: "IMPOSSIBLE",
+      categoryId: "550e8400-e29b-41d4-a716-446655440000",
+      reference: "Gênesis 6:14",
+      explanation: "Deus instruiu Noé a construir a arca antes do dilúvio.",
+      xpReward: 50,
+      difficultyScore: 10,
+      tags: ["pentateuco"],
+      alternatives: [
+        { description: "Noé", isCorrect: true },
+        { description: "Moisés", isCorrect: false },
+      ],
+    });
+    assert.equal(invalidDifficulty.success, false);
+    if (!invalidDifficulty.success) {
+      assert.equal(invalidDifficulty.error.issues[0]?.message, "Dificuldade inválida");
+    }
   });
 
   it("isSafeAvatarValue deve aceitar URLs http(s) e Data URLs de imagem e rejeitar esquemas inseguros", () => {
